@@ -1,0 +1,76 @@
+## Table of Contents
+1. Header Bar
+2. Translation Strings
+3. Master Locale
+4. Puppet Locales
+5. Configs
+
+# The Interface
+
+Getting to understand the interface of Translation Tracker can help make for an easy time using the tool
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d0f5a0d2-ef31-4dad-98d7-a84119cdf866" />
+
+This is the screen you'll see upon boot, and it'll have everything you'll need for writing translation strings, both for the modder's language as well as languages a mod is being translated into.
+
+## Header Bar
+<img width="1280" height="50" alt="image" src="https://github.com/user-attachments/assets/ac5052c6-8ad6-4ddf-b4af-250842925dc5" />
+
+This bar contains general buttons used for starting translations,
+
+* **Import** - opens a file selector, where you are able to import any pre-existing CSV-formatted (usually `.txt` files) or driver-formatted (`REPLACE_TRANSLATIONS.gd`) translation files. This isn't required, as you can drag and drop files into the application window to import them.
+* **Export** - available when there's data to save, will let you export the translation file as a driver file, typically `REPLACE_TRANSLATIONS.gd`
+* **Clear Translations** - will clear the entire state of the translation. If there's any unsaved data, it will prompt you if you want to continue.
+* **X** - Closes the application. If there's any unsaved data, it will prompt you if you want to continue.
+
+Anywhere there isn't a button is a place you can used to click and drag the application around.
+
+## Translation Strings
+<img width="269" height="161" alt="image" src="https://github.com/user-attachments/assets/b978aade-cea3-41b2-8c8d-d3f581441afe" />
+
+This section is where you'll be able to go through each individual translation entry for the game.
+
+* **Search** - lets you search through all available entries. The button below lets you choose whether the search is for translation string names, their translation contents, or for both
+* **+** - Add a translation entry. Will prompt you for a name when pressed.
+
+Each entry will have it's own set of options.
+<img width="268" height="47" alt="image" src="https://github.com/user-attachments/assets/46330355-4dbf-40c4-99f9-4672c1317e78" />
+
+Selecting the entry name will show it's strings, both for the master translation as well as any puppet translations.
+
+* **X** - Removes the entry. Will prompt you to make sure you want to.
+
+If there's any discrepancies between the string for the master locale and the selected puppet locale, a coloured checkmark will appear. If only a master locale exists, then these will not show.
+
+* Yellow - The selected puppet translation has a translation string, but it has not been updated to the current master entry version. Usually caused by adding new translations, or importing older translations. The button can be selected after opening the translation to override this if it's correct anyway.
+<img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/1be705dc-3c4d-4ed8-8cdb-6d7e5665856c" />
+
+* Red - The selected puppet translation does not contain a translation string for the entry.
+<img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/4de00846-aff6-463c-bd76-9af906f12886" />
+
+## Master Locale
+<img width="489" height="125" alt="image" src="https://github.com/user-attachments/assets/e1f3e4fd-5684-4be0-8467-8652a436d222" />
+
+This part handles the translated string provided by the master locale.
+
+* **+** - Adds a new locale and makes that the master locale, moving the old master locale to the puppet locales section
+
+## Puppet Locales
+<img width="489" height="151" alt="image" src="https://github.com/user-attachments/assets/56dae281-c833-4b0f-993b-8df72b0a6643" />
+
+This part handles any secondary locales, as well as providing a way to select between multiple. Any issues with string entries will update whenever you switch between puppet locales.
+
+* **+** - Adds a new puppet locale.
+* **X** - Deletes the selected puppet locale. Will prompt for confirmation
+* **<** - Swaps the current puppet locale and the master locale
+
+## Configs
+<img width="484" height="170" alt="image" src="https://github.com/user-attachments/assets/c9f3db0a-cf5c-408f-bdb9-de80a5ba0320" />
+
+These are available for both master and puppet locales, and check against a config being valid to add the locale. ID, section, and entry needs to be filled out to be valid, and the config needs to exist in the mod config file for the logic to be ran.
+* **Config ID** - Configuration ID (Usually mod name) for the mod to check for a config
+* **Config Section** - Section within the configuration ID
+* **Config Entry** - Config entry
+* **Invert Logic** - Whether the config logic would be inverted (i.e. translation doesn't get added if the logic would return as true). Not required and defaults to false.
+
+
+

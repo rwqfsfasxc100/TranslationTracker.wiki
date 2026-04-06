@@ -1,11 +1,13 @@
 # The Interface
 
 Getting to understand the interface of Translation Tracker can help make for an easy time using the tool
+
 <img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/02d56d68-ca0a-4885-947b-a4979755f078" />
 
 This is the screen you'll see upon boot, and it'll have everything you'll need for writing translation strings, both for the modder's language as well as languages a mod is being translated into.
 
 ## Header Bar
+
 <img width="1280" height="50" alt="image" src="https://github.com/user-attachments/assets/ac5052c6-8ad6-4ddf-b4af-250842925dc5" />
 
 This bar contains general buttons used for starting translations,
@@ -18,6 +20,7 @@ This bar contains general buttons used for starting translations,
 Anywhere there isn't a button is a place you can used to click and drag the application around.
 
 ## Translation Strings
+
 <img width="274" height="246" alt="image" src="https://github.com/user-attachments/assets/87913c50-7e58-4c91-8974-81f362bc2603" />
 
 This section is where you'll be able to go through each individual translation entry for the game.
@@ -29,6 +32,7 @@ This section is where you'll be able to go through each individual translation e
   * **Show: <>** - Lets you choose which entries are visible. Available options to show: all entries, only up-to-date entries, only out-of-date entries, or only missing entries.
 
 Each entry will have it's own set of options.
+
 <img width="268" height="47" alt="image" src="https://github.com/user-attachments/assets/46330355-4dbf-40c4-99f9-4672c1317e78" />
 
 Selecting the entry name will show it's strings, both for the master translation as well as any puppet translations.
@@ -38,12 +42,15 @@ Selecting the entry name will show it's strings, both for the master translation
 If there's any discrepancies between the string for the master locale and the selected puppet locale, a coloured checkmark will appear. If only a master locale exists, then these will not show.
 
 * Yellow - The selected puppet translation has a translation string, but it has not been updated to the current master entry version. Usually caused by adding new translations, or importing older translations. The button can be selected after opening the translation to override this if it's correct anyway.
+
 <img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/1be705dc-3c4d-4ed8-8cdb-6d7e5665856c" />
 
 * Red - The selected puppet translation does not contain a translation string for the entry.
+
 <img width="255" height="48" alt="image" src="https://github.com/user-attachments/assets/4de00846-aff6-463c-bd76-9af906f12886" />
 
 ## Master Locale
+
 <img width="489" height="125" alt="image" src="https://github.com/user-attachments/assets/e1f3e4fd-5684-4be0-8467-8652a436d222" />
 
 This part handles the translated string provided by the master locale.
@@ -51,6 +58,7 @@ This part handles the translated string provided by the master locale.
 * **+** - Adds a new locale and makes that the master locale, moving the old master locale to the puppet locales section
 
 ## Puppet Locales
+
 <img width="489" height="151" alt="image" src="https://github.com/user-attachments/assets/56dae281-c833-4b0f-993b-8df72b0a6643" />
 
 This part handles any secondary locales, as well as providing a way to select between multiple. Any issues with string entries will update whenever you switch between puppet locales.
@@ -60,6 +68,7 @@ This part handles any secondary locales, as well as providing a way to select be
 * **<** - Swaps the current puppet locale and the master locale
 
 ## Configs
+
 <img width="484" height="170" alt="image" src="https://github.com/user-attachments/assets/c9f3db0a-cf5c-408f-bdb9-de80a5ba0320" />
 
 These are available for both master and puppet locales, and check against a config being valid to add the locale. ID, section, and entry needs to be filled out to be valid, and the config needs to exist in the mod config file for the logic to be ran.

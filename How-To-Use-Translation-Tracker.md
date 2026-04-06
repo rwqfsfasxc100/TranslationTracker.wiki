@@ -1,7 +1,7 @@
 # The Interface
 
 Getting to understand the interface of Translation Tracker can help make for an easy time using the tool
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/d0f5a0d2-ef31-4dad-98d7-a84119cdf866" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/02d56d68-ca0a-4885-947b-a4979755f078" />
 
 This is the screen you'll see upon boot, and it'll have everything you'll need for writing translation strings, both for the modder's language as well as languages a mod is being translated into.
 
@@ -18,12 +18,15 @@ This bar contains general buttons used for starting translations,
 Anywhere there isn't a button is a place you can used to click and drag the application around.
 
 ## Translation Strings
-<img width="269" height="161" alt="image" src="https://github.com/user-attachments/assets/b978aade-cea3-41b2-8c8d-d3f581441afe" />
+<img width="274" height="246" alt="image" src="https://github.com/user-attachments/assets/87913c50-7e58-4c91-8974-81f362bc2603" />
 
 This section is where you'll be able to go through each individual translation entry for the game.
 
-* **Search** - lets you search through all available entries. The button below lets you choose whether the search is for translation string names, their translation contents, or for both
 * **+** - Add a translation entry. Will prompt you for a name when pressed.
+* **Search** - lets you search through all available entries.
+* **Search options** - toggles a submenu that gives you options to filter the displayed entries.
+  * **Search: <>** -  Lets you choose whether the search is for translation string names, their translation contents, or for both
+  * **Show: <>** - Lets you choose which entries are visible. Available options to show: all entries, only up-to-date entries, only out-of-date entries, or only missing entries.
 
 Each entry will have it's own set of options.
 <img width="268" height="47" alt="image" src="https://github.com/user-attachments/assets/46330355-4dbf-40c4-99f9-4672c1317e78" />

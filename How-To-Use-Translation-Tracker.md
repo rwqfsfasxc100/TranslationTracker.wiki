@@ -1,10 +1,3 @@
-## Table of Contents
-1. Header Bar
-2. Translation Strings
-3. Master Locale
-4. Puppet Locales
-5. Configs
-
 # The Interface
 
 Getting to understand the interface of Translation Tracker can help make for an easy time using the tool

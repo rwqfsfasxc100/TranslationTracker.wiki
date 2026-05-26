@@ -8,7 +8,7 @@ This is the screen you'll see upon boot, and it'll have everything you'll need f
 
 ## Header Bar
 
-<img width="1532" height="56" alt="image" src="https://github.com/user-attachments/assets/7aabd3e6-1371-4f74-9faa-e9c66042a055" />
+<img width="1532" height="30" alt="image" src="https://github.com/user-attachments/assets/7aabd3e6-1371-4f74-9faa-e9c66042a055" />
 
 This bar contains general buttons used for starting translations,
 

@@ -2,7 +2,7 @@
 
 Getting to understand the interface of Translation Tracker can help make for an easy time using the tool
 
-<img width="1532" height="857" alt="Screenshot 2026-05-26 09 20 00" src="https://github.com/user-attachments/assets/48866649-e582-4ad7-9209-0020a81f6960" />
+<img width="1532" height="428" src="https://github.com/user-attachments/assets/48866649-e582-4ad7-9209-0020a81f6960" />
 
 This is the screen you'll see upon boot, and it'll have everything you'll need for writing translation strings, both for the modder's language as well as languages a mod is being translated into.
 

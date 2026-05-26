@@ -81,5 +81,4 @@ These are available for both master and puppet locales, and check against a conf
 * **Copy these configs** - Copies the current config setup to an internal clipboard to make duplicating config setups easier
 * **Paste configs** - Sets the current config to the config setup on the clipboard
 
-
-
+If you are unfamiliar with this tool, I would personally try things to get a feel for how things work and how you would add, modify, and save translations. If you have any questions, feel free to join the [ΔV Discord](https://discord.gg/dv), where I am available to answer and help with anything.

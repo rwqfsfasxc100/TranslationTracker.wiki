@@ -2,19 +2,21 @@
 
 Getting to understand the interface of Translation Tracker can help make for an easy time using the tool
 
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/02d56d68-ca0a-4885-947b-a4979755f078" />
+<img width="1532" height="857" alt="image" src="https://github.com/user-attachments/assets/6efeaeee-b0e9-4b14-87bc-7946af9dcebf" />
 
 This is the screen you'll see upon boot, and it'll have everything you'll need for writing translation strings, both for the modder's language as well as languages a mod is being translated into.
 
 ## Header Bar
 
-<img width="1280" height="50" alt="image" src="https://github.com/user-attachments/assets/ac5052c6-8ad6-4ddf-b4af-250842925dc5" />
+<img width="1532" height="56" alt="image" src="https://github.com/user-attachments/assets/7aabd3e6-1371-4f74-9faa-e9c66042a055" />
 
 This bar contains general buttons used for starting translations,
 
 * **Import** - opens a file selector, where you are able to import any pre-existing CSV-formatted (usually `.txt` files) or driver-formatted (`REPLACE_TRANSLATIONS.gd`) translation files. This isn't required, as you can drag and drop files into the application window to import them.
 * **Export** - available when there's data to save, will let you export the translation file as a driver file, typically `REPLACE_TRANSLATIONS.gd`
 * **Clear Translations** - will clear the entire state of the translation. If there's any unsaved data, it will prompt you if you want to continue.
+* **_** - Minimizes the application.
+* **□** - Toggles whether the application is maximized.
 * **X** - Closes the application. If there's any unsaved data, it will prompt you if you want to continue.
 
 Anywhere there isn't a button is a place you can used to click and drag the application around.
@@ -69,13 +71,15 @@ This part handles any secondary locales, as well as providing a way to select be
 
 ## Configs
 
-<img width="484" height="170" alt="image" src="https://github.com/user-attachments/assets/c9f3db0a-cf5c-408f-bdb9-de80a5ba0320" />
+<img width="504" height="271" alt="image" src="https://github.com/user-attachments/assets/606d02e0-13d6-4052-946b-33febe4476a3" />
 
 These are available for both master and puppet locales, and check against a config being valid to add the locale. ID, section, and entry needs to be filled out to be valid, and the config needs to exist in the mod config file for the logic to be ran.
 * **Config ID** - Configuration ID (Usually mod name) for the mod to check for a config
 * **Config Section** - Section within the configuration ID
 * **Config Entry** - Config entry
 * **Invert Logic** - Whether the config logic would be inverted (i.e. translation doesn't get added if the logic would return as true). Not required and defaults to false.
+* **Copy these configs** - Copies the current config setup to an internal clipboard to make duplicating config setups easier
+* **Paste configs** - Sets the current config to the config setup on the clipboard
 
 
 

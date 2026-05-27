@@ -2,6 +2,9 @@ Welcome to the TranslationTracker wiki!
 
 This is a tool used to assist with creating and maintaining translations within mods
 
+## Part 1 - [User Interface and Layout](https://github.com/rwqfsfasxc100/TranslationTracker/wiki/User-Interface-and-Layout)
+Getting to understand the layout is key to being able to navigate the tool. Most of it is relatively intuitive, however it's still good to have a reference regardless.
+
 ## Part 2 - [How To Use Translation Tracker](https://github.com/rwqfsfasxc100/TranslationTracker/wiki/How-To-Use-Translation-Tracker)
 This page covers information on how to use the tool itself. I recommend giving this a read and familiarizing yourself with the tool before figuring out how to submit translations.
 

@@ -6,7 +6,7 @@ These are functions of the tool that are intended for translators and modders al
 
 The import menu can be opened from the `Import` button on the top of the screen, which will open the file select dialogue. Locate the mod's directory.
 
-<img width="263" height="93" alt="image" src="https://github.com/user-attachments/assets/12564a0d-0fd8-4805-9598-f04e7bebf1bd" />
+<img width="271" height="26" alt="image" src="https://github.com/user-attachments/assets/fc8a872f-7515-4185-a98b-1676bbb3613a" />
 <img width="454" height="247" alt="image" src="https://github.com/user-attachments/assets/ea32b944-626e-49f1-93aa-0d2bb5359bd2" />
 
 Locate the mod's `REPLACE_TRANSLATIONS.gd` file. This is found within a directory with the name starting with `HEVLIB_`. 

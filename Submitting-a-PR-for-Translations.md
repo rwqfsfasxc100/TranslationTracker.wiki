@@ -15,9 +15,8 @@ First, go to the mod repository that you're looking to help translate. You'll wa
 
 After forking, head to the GtiHub Desktop app and make sure you're signed in. You'll want to select the `Current Repository` button on the top left. It will look a little different as I've already got a repository setup, but the functionality is the same. You'll want to then press `Add` and then `Clone repository`.
 
-<img width="328" height="120" src="https://github.com/user-attachments/assets/95ab4856-c0d8-4151-99d0-f404 />
+<img width="328" height="120" src="https://github.com/user-attachments/assets/95ab4856-c0d8-4151-99d0-f4041c002b6e" />
 <img width="487" height="158" src="https://github.com/user-attachments/assets/6673a28a-d8b3-49de-bc82-af86c19037cf" />
-1c002b6e" />
 
 Once opening the clone page, your fork should show up in the list (if not, press the refresh button to reload it). Select the repository, and make sure you have a directory setup to store the repositories (I personally have it setup to `D:\Repositories`, but it can be anywhere), and then clone the repository. 
 
